@@ -1,0 +1,1 @@
+![Screenshot_Insert.png](D:\Kotlin\Example\SQLiteDatabaseInKotlin\app\src\main\assets\data\Screenshot_Insert.png)
